@@ -1,5 +1,5 @@
 
-const API = "http://localhost:5000/api";
+const API = "https://complaint-management-system-backend-g9fg.onrender.com/api";
 
 let token = localStorage.getItem("token");
 let currentUser = JSON.parse(localStorage.getItem("user") || "null");
